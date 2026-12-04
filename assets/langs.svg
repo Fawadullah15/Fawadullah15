@@ -53,7 +53,7 @@
 <text x="660" y="97" font-size="10" fill="#71717A" font-weight="400" text-anchor="start" dominant-baseline="auto">4.3%</text>
 <text x="20" y="121" font-size="11" fill="#E4E4E7" font-weight="400" text-anchor="start" dominant-baseline="auto">Python</text>
 <rect x="180" y="113" width="470" height="10" fill="#18181B" rx="3"/>
-<rect x="180" y="113" width="2" height="10" rx="3" fill="#71717A" style="animation:grow 0.9s cubic-bezier(0.16,1,0.3,1) 0.25s forwards;transform:scaleX(0);transform-origin:180px center;"/>
+<rect x="180" y="113" width="3" height="10" rx="3" fill="#71717A" style="animation:grow 0.9s cubic-bezier(0.16,1,0.3,1) 0.25s forwards;transform:scaleX(0);transform-origin:180px center;"/>
 <text x="660" y="121" font-size="10" fill="#71717A" font-weight="400" text-anchor="start" dominant-baseline="auto">0.6%</text>
 <text x="20" y="145" font-size="11" fill="#E4E4E7" font-weight="400" text-anchor="start" dominant-baseline="auto">EJS</text>
 <rect x="180" y="137" width="470" height="10" fill="#18181B" rx="3"/>
