@@ -11,6 +11,17 @@
 
 <img src="assets/hero.svg" width="820" alt="Fawadullah Imraj — AI Engineer · Automation Engineer · Founder @ Quantum AI">
 
+<br><br>
+
+<a href="https://quantumaitech.vercel.app/"><img src="https://img.shields.io/badge/Quantum%20AI-CEO%20%26%20Co--Founder-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Quantum AI"></a>
+<a href="https://github.com/Fawadullah15/mech-copilot"><img src="https://img.shields.io/badge/NYLP%20AI%20Hackathon%202026-Mech--Copilot-004A80?style=for-the-badge" alt="NYLP AI Hackathon 2026"></a>
+<a href="https://github.com/Fawadullah15/FlameLens-AI"><img src="https://img.shields.io/badge/NASA%20Space%20Apps%202026-FlameLens%20AI-1E3A8A?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"></a>
+<a href="https://monkeydoo.netlify.app/"><img src="https://img.shields.io/badge/MonkeyDoo-Creative%20Studio-111827?style=for-the-badge" alt="MonkeyDoo"></a>
+
+<br><br>
+
+<sub><b>30+ Shipped Systems</b> &nbsp;·&nbsp; <b>AI &amp; Autonomous Agents</b> &nbsp;·&nbsp; <b>Commercial Desktop ERPs</b> &nbsp;·&nbsp; <b>Deterministic Engineering Copilots</b> &nbsp;·&nbsp; <b>Full-Stack Web Platforms</b></sub>
+
 </div>
 
 <br>
@@ -25,9 +36,9 @@
 
 <br>
 
-I am an **AI Engineer**, **Automation Engineer**, and **Technology Founder** based in Peshawar, Pakistan. I architect autonomous agentic pipelines, intelligent enterprise software, and engineering calculation engines that merge state-of-the-art AI reasoning with production-grade deterministic reliability.
+I am an **AI Engineer**, **Automation Engineer**, and **Technology Founder** based in Peshawar, Pakistan. I architect autonomous agentic systems, commercial desktop ERPs, and deterministic engineering copilots that pair LLM reasoning with verifiable, production-grade reliability.
 
-Currently leading technical vision and software solutions as **CEO & Co-Founder of [Quantum AI](https://quantumaitech.vercel.app/)**, while pursuing my **BS in Artificial Intelligence at the University of Peshawar**. 
+Currently leading product and technical strategy as **CEO & Co-Founder of [Quantum AI](https://quantumaitech.vercel.app/)**, while pursuing my **BS in Artificial Intelligence at the University of Peshawar**.
 
 > *"The future of software is not just predictive text — it is autonomous agents executing deterministic, high-stakes tasks with verifiable reliability."*
 
@@ -36,11 +47,11 @@ Currently leading technical vision and software solutions as **CEO & Co-Founder 
 ### Leadership & Ventures
 
 * **[Quantum AI](https://quantumaitech.vercel.app/)** — *CEO & Co-Founder (2024 – Present)*  
-  Spearheading development of enterprise AI architectures, multi-agent automated workflows, campus management platforms, and intelligent client software solutions.
-* **[Monkey Doo](https://github.com/Fawadullah15)** — *Founder & Lead AI Engineer (2023 – Present)*  
-  Engineered custom offline-first desktop systems, point-of-sale inventory management, financial reporting software, and operational business tooling.
+  Building enterprise AI systems, multi-agent automation pipelines, commercial desktop software (`LexPro`, `ShopManager`, `VetPharma`, `School Fee Manager`), and full-stack client platforms.
+* **[MonkeyDoo](https://monkeydoo.netlify.app/)** — *Founder & Creative Lead (2023 – Present)*  
+  Creative technology studio delivering custom CMS platforms, 3D interactive web experiences, and brand engineering (`Monkeydoo`, `FawadImraj Studio`, `Fawad.house`).
 * **Nebula X Cosmos** — *Founder Initiative (2023)*  
-  Early entrepreneurial exploration into autonomous technical services and multi-platform automation pipelines.
+  Early entrepreneurial lab exploring autonomous technical services and multi-platform automation workflows.
 
 <br>
 
@@ -62,9 +73,14 @@ Currently leading technical vision and software solutions as **CEO & Co-Founder 
 
 <br>
 
-#### ⚡ Flagship Project Spotlight: [Mechanical Engineering Copilot](https://github.com/Fawadullah15/mech-copilot)
-> **Deterministic CAD & Engineering Calculation Engine**  
-> An active incubator project developed at the University of Peshawar connecting LLMs and agentic reasoning with rigorous mechanical formulas, beam deflection models, gear stress calculations, and automated CAD validation scripts. Eliminates LLM math hallucinations in engineering design.
+### ⚡ Flagship Spotlights
+
+| Flagship System | Domain | What It Solves |
+| :--- | :--- | :--- |
+| **[Mechanical Engineering Copilot](https://github.com/Fawadullah15/mech-copilot)** | `NYLP AI Hackathon 2026` · `CAD/CAE` | Bridges Gemini/OpenAI reasoning with deterministic Python machine-element calculations, standards validation, and Neon Postgres persistence — eliminating LLM math hallucinations in engineering design. |
+| **[FlameLens AI](https://github.com/Fawadullah15/FlameLens-AI)** | `NASA Space Apps 2026` · `Scientific AI` | Microgravity combustion scientific intelligence platform (Challenge 08: *Flame in Freefall*) built with FastAPI and React. |
+| **[CropRotation Pakistan](https://github.com/Fawadullah15/croprotation-)** | `AgriTech AI` · `Geospatial` | AI-powered crop rotation and soil intelligence for Pakistani farmers combining Gemini AI, interactive Leaflet/Google Maps farmland selection, and PDF reporting. |
+| **[Stonic AI Desktop Agent](https://github.com/Fawadullah15/stonic-desktop-agent)** | `Autonomous OS Agent` | Clean-room Windows desktop agent built with Electron, React 19, native Win32 `ctypes` automation, Playwright browser orchestration, and SQLite memory. |
 
 <br>
 
@@ -104,22 +120,60 @@ Currently leading technical vision and software solutions as **CEO & Co-Founder 
 
 <br>
 
-| Repository | Primary Architecture | Focus & Impact |
+### Flagship Architecture Matrix
+
+| Repository | Stack & Architecture | Purpose & Impact |
 | :--- | :--- | :--- |
-| **[`mech-copilot`](https://github.com/Fawadullah15/mech-copilot)** | Python · LangChain · RAG · CAD | AI copilot pairing LLMs with deterministic mechanical calculations & design validation. |
-| **[`Quantum_AI`](https://github.com/Fawadullah15/Quantum_AI)** | Next.js · TypeScript · Multi-Agent | Core platform for enterprise automation, campus management, and client AI agents. |
-| **[`Jarvis`](https://github.com/Fawadullah15/Jarvis)** | Python · Function Calling · OS APIs | Desktop-level autonomous system assistant powered by tool execution and agentic loops. |
-| **[`Shop-Management-System`](https://github.com/Fawadullah15/Shop-Management-System)** | JavaScript · React · SQLite · Desktop | Offline-first enterprise POS, inventory tracking, analytics, and business reporting software. |
-| **[`Paper-to-Prep`](https://github.com/Fawadullah15/Paper-to-Prep)** | Python · Document AI · Automation | Academic document ingestion pipeline transforming complex papers into structured exam preparation. |
-| **[`OmniRoute`](https://github.com/Fawadullah15/OmniRoute)** | Python · FastAPI · LLM Proxy | Multi-provider intelligent LLM routing proxy with latency optimization and fallback management. |
+| **[`mech-copilot`](https://github.com/Fawadullah15/mech-copilot)** | `React` · `Express` · `Python` · `Neon` · `Gemini` | Traceable, standards-governed mechanical engineering copilot with deterministic calculation workers. |
+| **[`FlameLens-AI`](https://github.com/Fawadullah15/FlameLens-AI)** | `FastAPI` · `Python` · `React` · `Vite` | NASA Space Apps 2026 microgravity combustion analysis & scientific intelligence platform. |
+| **[`croprotation-`](https://github.com/Fawadullah15/croprotation-)** | `React 19` · `Express` · `Gemini` · `Leaflet` | Smart crop rotation & soil telemetry platform with interactive farmland mapping. |
+| **[`stonic-desktop-agent`](https://github.com/Fawadullah15/stonic-desktop-agent)** | `Electron` · `React 19` · `Win32 ctypes` · `Playwright` | Autonomous Windows desktop agent with persistent SQLite memory & multi-provider LLM control. |
+| **[`access-ai-platform`](https://github.com/Fawadullah15/access-ai-platform)** | `FastAPI` · `SQLAlchemy` · `React` · `Docker` | Multilingual opportunity discovery & application assistance platform for Pakistani youth. |
+| **[`lexpro-legal-management`](https://github.com/Fawadullah15/lexpro-legal-management)** | `Electron` · `Express` · `Drizzle` · `SQLite` · `DeepSeek` | Commercial legal practice & advocate management suite with AI legal research & OCR. |
+| **[`Shop-Management-System`](https://github.com/Fawadullah15/Shop-Management-System)** | `FastAPI` · `React` · `PyWebView` · `SQLite` | Offline-first commercial POS, inventory, analytics, and license-keyed desktop system. |
+| **[`vet-pharmacy-system`](https://github.com/Fawadullah15/vet-pharmacy-system)** | `FastAPI` · `React` · `Chart.js` · `PyInstaller` | Commercial veterinary pharmacy POS, batch/expiry tracking, and licensing suite. |
+| **[`Quantum_AI`](https://github.com/Fawadullah15/Quantum_AI)** | `Next.js` · `Three.js (R3F)` · `Prisma` · `Vercel Blob` | Official Quantum AI corporate platform with 3D scenes, CMS, and AI assistant. |
+| **[`daudsons-armoury`](https://github.com/Fawadullah15/daudsons-armoury)** | `Express` · `Prisma` · `PostgreSQL` · `Docker` | Enterprise full-stack CMS & catalog platform for Daudsons Armoury (est. 1953). |
 
 <br>
 
 <details>
-<summary><sub>View complete repository archive →</sub></summary>
+<summary><b>📂 Explore Complete Public Portfolio by Domain (25+ Repositories) →</b></summary>
 <br>
 
-Explore all public research and software at [github.com/Fawadullah15?tab=repositories](https://github.com/Fawadullah15?tab=repositories).
+#### 🤖 AI Systems, Agents & Engineering
+* [`mech-copilot`](https://github.com/Fawadullah15/mech-copilot) — Mechanical Engineering Copilot (NYLP AI Hackathon 2026)
+* [`FlameLens-AI`](https://github.com/Fawadullah15/FlameLens-AI) — Microgravity Combustion Scientific Intelligence (NASA Space Apps 2026)
+* [`croprotation-`](https://github.com/Fawadullah15/croprotation-) — CropRotation Pakistan AI & Soil Intelligence
+* [`stonic-desktop-agent`](https://github.com/Fawadullah15/stonic-desktop-agent) — Stonic AI Autonomous Windows Desktop Agent
+* [`access-ai-platform`](https://github.com/Fawadullah15/access-ai-platform) — AccessAI Multilingual Opportunity Platform
+* [`eng-cad-cae-platform`](https://github.com/Fawadullah15/eng-cad-cae-platform) — Electron + Three.js + Monaco CAD/CAM/CAE Platform
+* [`paperclip-ai-local-ops`](https://github.com/Fawadullah15/paperclip-ai-local-ops) — Paperclip AI Local Operations & PowerShell Automation
+* [`Jarvis`](https://github.com/Fawadullah15/Jarvis) · [`Paper-to-Prep`](https://github.com/Fawadullah15/Paper-to-Prep) · [`OmniRoute`](https://github.com/Fawadullah15/OmniRoute)
+
+#### 💼 Commercial Desktop, ERP & Business Software
+* [`lexpro-legal-management`](https://github.com/Fawadullah15/lexpro-legal-management) — LexPro Legal & Advocate Management System
+* [`Shop-Management-System`](https://github.com/Fawadullah15/Shop-Management-System) — ShopManager POS & Inventory System
+* [`vet-pharmacy-system`](https://github.com/Fawadullah15/vet-pharmacy-system) — VetPharma Veterinary Pharmacy Management System
+
+#### 🌐 Production Websites, Portals & 3D Experiences
+* [`Quantum_AI`](https://github.com/Fawadullah15/Quantum_AI) — Quantum AI Official 3D Platform
+* [`daudsons-armoury`](https://github.com/Fawadullah15/daudsons-armoury) — Daudsons Armoury Enterprise Platform
+* [`ydp-website`](https://github.com/Fawadullah15/ydp-website) — Youth Development Program (YDP) Official Portal
+* [`Monkeydoo`](https://github.com/Fawadullah15/Monkeydoo) — MonkeyDoo Creative Agency & Custom CMS
+* [`fawad-house-portfolio`](https://github.com/Fawadullah15/fawad-house-portfolio) — 3D Kame House Interactive Portfolio
+* [`fawadimraj-studio`](https://github.com/Fawadullah15/fawadimraj-studio) — FawadImraj Studio Web App
+* [`advance-innovators-school`](https://github.com/Fawadullah15/advance-innovators-school) · [`eden-school-system-react`](https://github.com/Fawadullah15/eden-school-system-react) · [`medbillservices-corporate-react`](https://github.com/Fawadullah15/medbillservices-corporate-react)
+* [`mr-cod-peshawar`](https://github.com/Fawadullah15/mr-cod-peshawar) · [`habibi-restaurant-website`](https://github.com/Fawadullah15/habibi-restaurant-website) · [`emirates-bright-services`](https://github.com/Fawadullah15/emirates-bright-services)
+* [`cinematic-creative-agency`](https://github.com/Fawadullah15/cinematic-creative-agency) · [`saudi-flors-website`](https://github.com/Fawadullah15/saudi-flors-website) · [`abubakar-multimedia-website`](https://github.com/Fawadullah15/abubakar-multimedia-website)
+* [`wizards-chess-3d`](https://github.com/Fawadullah15/wizards-chess-3d) · [`fawad-business-ecosystem`](https://github.com/Fawadullah15/fawad-business-ecosystem)
+
+#### 🧪 Learning Labs, Coursework & Utilities
+* [`python-langchain-workspace`](https://github.com/Fawadullah15/python-langchain-workspace) · [`python-oop-notebooks`](https://github.com/Fawadullah15/python-oop-notebooks) · [`cpp-semester-coursework`](https://github.com/Fawadullah15/cpp-semester-coursework) · [`java-oop-ml-assignments`](https://github.com/Fawadullah15/java-oop-ml-assignments) · [`ai-gateway-scratch-utilities`](https://github.com/Fawadullah15/ai-gateway-scratch-utilities)
+
+<br>
+
+<sub>Browse all repositories at [github.com/Fawadullah15?tab=repositories](https://github.com/Fawadullah15?tab=repositories).</sub>
 
 </details>
 
