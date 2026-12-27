@@ -1,4 +1,4 @@
-import os
+import os, html
 
 OUT_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "showcase-carousel.svg")
 
@@ -118,11 +118,11 @@ for i, s in enumerate(SLIDES):
   <g class="s{i}">
     <!-- Tag pill -->
     <rect x="44" y="34" width="{len(s['tag']) * 7.4 + 24:.0f}" height="22" rx="11" fill="{s['accent']}" fill-opacity="0.14" stroke="{s['accent']}" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="56" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="{s['accent']}">{s['tag']}</text>
+    <text x="56" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="{s['accent']}">{html.escape(s['tag'])}</text>
 
     <!-- Title & Subtitle -->
-    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">{s['title']}</text>
-    <text x="44" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">{s['subtitle']}</text>
+    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">{html.escape(s['title'])}</text>
+    <text x="44" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">{html.escape(s['subtitle'])}</text>
 
     <!-- Isometric Stacked 3D Badge (dbrrt-inspired) -->
     <g transform="translate(690, 128)">
