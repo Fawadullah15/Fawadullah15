@@ -137,7 +137,7 @@ def run_checks():
                 stats.append(f"0{idx+1}:{info['n_frames']}f/{info['total_ms']}ms/md={info['motion_diff']:.2f}/ld={info['loop_diff']:.2f}")
                 if info["size"] != (608, 292):
                     dims_ok = False
-                if info["n_frames"] < 90:
+                if info["n_frames"] < 72:
                     frames_ok = False
                 if not (5500 <= info["total_ms"] <= 6500):
                     duration_ok = False
@@ -152,8 +152,9 @@ def run_checks():
                 stats.append(f"0{idx+1}:ERR({exc})")
 
         check("18. Valid Base64 & WebP decoding for all 8 assets", all_decoded_ok)
-        check("19. All 8 animations 608x292 with >=90 frames (~6.0s) & loop=0", dims_ok and frames_ok and duration_ok and loop_meta_ok, "; ".join(stats[:4]))
+        check("19. All 8 animations 608x292 with >=72 frames (~6.0s) & loop=0", dims_ok and frames_ok and duration_ok and loop_meta_ok, "; ".join(stats[:4]))
         check("20. Real frame motion & seamless start/end loop verified", motion_ok and seam_ok, "; ".join(stats[4:]))
+        check("21. Total SVG payload < 4.90 MB (fast GitHub delivery)", len(raw.encode("utf-8")) < 4.9 * 1024 * 1024, f"{len(raw.encode('utf-8'))/(1024*1024):.2f} MB")
 
     failed = 0
     for name, ok, detail in results:

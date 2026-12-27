@@ -10,6 +10,7 @@
   <img
     src="assets/showcase.svg"
     width="820"
+    height="320"
     alt="Fawadullah Imraj animated AI engineering project showcase"
   />
 </p>
