@@ -1,4 +1,4 @@
-"""Project definitions for the Fawadullah15 animated GitHub showcase."""
+"""Project definitions for the Fawadullah15 animated 3D GitHub showcase."""
 
 PROJECTS = [
     {
@@ -8,7 +8,8 @@ PROJECTS = [
         "category": "INDUSTRIAL AI",
         "accent": "#58A6FF",
         "technologies": ["AI", "CAD", "ENGINEERING"],
-        "illustration": "mechanical_shaft",
+        "render_file": "01_mech_copilot.webp",
+        "overlay": "cad_shaft",
     },
     {
         "id": "FlameLens-AI",
@@ -17,7 +18,8 @@ PROJECTS = [
         "category": "NASA SPACE APPS 2026",
         "accent": "#FF8A4C",
         "technologies": ["FASTAPI", "REACT", "SCIENTIFIC AI"],
-        "illustration": "combustion_chamber",
+        "render_file": "02_flamelens_ai.webp",
+        "overlay": "combustion",
     },
     {
         "id": "croprotation-",
@@ -26,7 +28,8 @@ PROJECTS = [
         "category": "AGRICULTURAL AI",
         "accent": "#56D364",
         "technologies": ["GEMINI AI", "LEAFLET", "REACT 19"],
-        "illustration": "crop_rotation_field",
+        "render_file": "03_crop_rotation.webp",
+        "overlay": "agritech",
     },
     {
         "id": "stonic-desktop-agent",
@@ -35,7 +38,8 @@ PROJECTS = [
         "category": "DESKTOP AUTOMATION",
         "accent": "#BC8CFF",
         "technologies": ["ELECTRON", "WIN32", "PLAYWRIGHT"],
-        "illustration": "desktop_intelligence",
+        "render_file": "04_stonic_agent.webp",
+        "overlay": "desktop",
     },
     {
         "id": "lexpro-legal-management",
@@ -44,7 +48,8 @@ PROJECTS = [
         "category": "LEGAL TECHNOLOGY",
         "accent": "#D2A8FF",
         "technologies": ["ELECTRON", "DRIZZLE", "DEEPSEEK"],
-        "illustration": "legal_suite",
+        "render_file": "05_lexpro_legal.webp",
+        "overlay": "legal",
     },
     {
         "id": "Quantum_AI",
@@ -53,7 +58,8 @@ PROJECTS = [
         "category": "AI SYSTEMS & SOFTWARE",
         "accent": "#79C0FF",
         "technologies": ["NEXT.JS", "THREE.JS", "PRISMA"],
-        "illustration": "quantum_structure",
+        "render_file": "06_quantum_ai.webp",
+        "overlay": "quantum",
     },
     {
         "id": "Shop-Management-System",
@@ -62,7 +68,8 @@ PROJECTS = [
         "category": "BUSINESS SOFTWARE",
         "accent": "#E3B341",
         "technologies": ["FASTAPI", "REACT", "SQLITE"],
-        "illustration": "pos_analytics",
+        "render_file": "07_shop_management.webp",
+        "overlay": "pos",
     },
     {
         "id": "access-ai-platform",
@@ -71,6 +78,7 @@ PROJECTS = [
         "category": "SOCIAL IMPACT AI",
         "accent": "#F778BA",
         "technologies": ["FASTAPI", "REACT", "DOCKER"],
-        "illustration": "knowledge_network",
+        "render_file": "08_access_ai.webp",
+        "overlay": "global",
     },
 ]

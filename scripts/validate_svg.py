@@ -38,7 +38,9 @@ def run_checks():
         tags = [elem.tag.split("}")[-1].lower() for elem in root.iter()]
         check("6. No <script> elements", "script" not in tags)
         check("7. No <foreignObject> elements", "foreignobject" not in tags)
-        check("8. No external <image> elements", "image" not in tags)
+        img_hrefs = [elem.attrib.get("href", "") or elem.attrib.get("{http://www.w3.org/1999/xlink}href", "") for elem in root.iter() if elem.tag.split("}")[-1].lower() == "image"]
+        ext_imgs = [h for h in img_hrefs if not h.startswith("data:image/")]
+        check("8. No external <image> elements (embedded data URIs only)", len(ext_imgs) == 0 and len(img_hrefs) == 8, f"{len(img_hrefs)} embedded")
 
         ext_urls = [u for u in re.findall(r"https?://[^\s\"'<>]+", raw, re.I) if u != "http://www.w3.org/2000/svg"]
         check("9. No external CSS/font/URL references", len(ext_urls) == 0, str(ext_urls))
