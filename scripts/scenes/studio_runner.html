@@ -19,14 +19,18 @@
   <script type="module">
     const params = new URLSearchParams(location.search);
     const sceneName = params.get('scene') || 'scene_01_mech';
-    const w = parseInt(params.get('w') || '684', 10);
-    const h = parseInt(params.get('h') || '328', 10);
+    const w = parseInt(params.get('w') || '608', 10);
+    const h = parseInt(params.get('h') || '292', 10);
     const mod = await import(`/scenes/${sceneName}.js`);
     const controller = mod.initScene(w, h);
     window.renderFrame = (frameIdx, totalFrames) => {
-      const t = (frameIdx % totalFrames) / totalFrames; // [0, 1) exact periodic loop
+      const t = (frameIdx % totalFrames) / totalFrames; // [0, 1) periodic loop
       controller.update(t);
-      controller.renderer.render(controller.scene, controller.camera);
+      if (typeof controller.render === 'function') {
+        controller.render();
+      } else {
+        controller.renderer.render(controller.scene, controller.camera);
+      }
       return true;
     };
     window.__SCENE_READY__ = true;
