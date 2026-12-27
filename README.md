@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="assets/showcase-carousel.svg" width="820" alt="Fawadullah Imraj — Flagship Projects Showcase">
+<img src="assets/showcase.svg" width="820" alt="Fawadullah Imraj — Flagship Projects Showcase">
 
 <br>
 

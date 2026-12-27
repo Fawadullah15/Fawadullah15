@@ -1,6 +1,6 @@
 import os, html
 
-OUT_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "showcase-carousel.svg")
+OUT_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "showcase.svg")
 
 SLIDES = [
     {
