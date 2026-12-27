@@ -1,4 +1,4 @@
-"""Project definitions for the Fawadullah15 animated 3D GitHub showcase."""
+"""Project definitions for the animated 3D GitHub Showcase V2."""
 
 PROJECTS = [
     {
@@ -9,6 +9,8 @@ PROJECTS = [
         "accent": "#58A6FF",
         "technologies": ["AI", "CAD", "ENGINEERING"],
         "render_file": "01_mech_copilot.webp",
+        "anim_file": "01_mech_copilot.webp",
+        "hud_label": "AISI 4140 · ROTATING SHAFT · LASER METROLOGY",
         "overlay": "cad_shaft",
     },
     {
@@ -19,6 +21,8 @@ PROJECTS = [
         "accent": "#FF8A4C",
         "technologies": ["FASTAPI", "REACT", "SCIENTIFIC AI"],
         "render_file": "02_flamelens_ai.webp",
+        "anim_file": "02_flamelens_ai.webp",
+        "hud_label": "0g QUARTZ CHAMBER · LIVE FLAME FRONT",
         "overlay": "combustion",
     },
     {
@@ -29,6 +33,8 @@ PROJECTS = [
         "accent": "#56D364",
         "technologies": ["GEMINI AI", "LEAFLET", "REACT 19"],
         "render_file": "03_crop_rotation.webp",
+        "anim_file": "03_crop_rotation.webp",
+        "hud_label": "3-STRATA SOIL · IRRIGATION & MOISTURE PULSE",
         "overlay": "agritech",
     },
     {
@@ -39,6 +45,8 @@ PROJECTS = [
         "accent": "#BC8CFF",
         "technologies": ["ELECTRON", "WIN32", "PLAYWRIGHT"],
         "render_file": "04_stonic_agent.webp",
+        "anim_file": "04_stonic_agent.webp",
+        "hud_label": "AUTONOMOUS CURSOR · MULTI-STEP EXECUTION",
         "overlay": "desktop",
     },
     {
@@ -49,6 +57,8 @@ PROJECTS = [
         "accent": "#D2A8FF",
         "technologies": ["ELECTRON", "DRIZZLE", "DEEPSEEK"],
         "render_file": "05_lexpro_legal.webp",
+        "anim_file": "05_lexpro_legal.webp",
+        "hud_label": "DOCUMENT VERIFICATION · KINETIC SCALES",
         "overlay": "legal",
     },
     {
@@ -59,6 +69,8 @@ PROJECTS = [
         "accent": "#79C0FF",
         "technologies": ["NEXT.JS", "THREE.JS", "PRISMA"],
         "render_file": "06_quantum_ai.webp",
+        "anim_file": "06_quantum_ai.webp",
+        "hud_label": "3-AXIS GIMBAL · OPTICAL CRYSTAL CORE",
         "overlay": "quantum",
     },
     {
@@ -69,6 +81,8 @@ PROJECTS = [
         "accent": "#E3B341",
         "technologies": ["FASTAPI", "REACT", "SQLITE"],
         "render_file": "07_shop_management.webp",
+        "anim_file": "07_shop_management.webp",
+        "hud_label": "LIVE SCAN · NFC CHECKOUT · THERMAL FEED",
         "overlay": "pos",
     },
     {
@@ -79,6 +93,8 @@ PROJECTS = [
         "accent": "#F778BA",
         "technologies": ["FASTAPI", "REACT", "DOCKER"],
         "render_file": "08_access_ai.webp",
+        "anim_file": "08_access_ai.webp",
+        "hud_label": "GLOBAL OPPORTUNITY ROUTING · 98% MATCH",
         "overlay": "global",
     },
 ]
