@@ -6,24 +6,24 @@
   ╚══════════════════════════════════════════════════════╝
 -->
 
-<div align="center">
+<p align="center">
+  <img
+    src="assets/showcase.svg"
+    width="820"
+    alt="Fawadullah Imraj animated AI engineering project showcase"
+  />
+</p>
 
-<img src="assets/showcase-v2.svg" width="820" alt="Fawadullah Imraj — Flagship Projects Showcase">
-
-<br>
-
-<sub>
-  <a href="https://github.com/Fawadullah15/mech-copilot">mech-copilot</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/FlameLens-AI">FlameLens-AI</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/croprotation-">croprotation-</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/stonic-desktop-agent">stonic-desktop-agent</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/lexpro-legal-management">lexpro-legal-management</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/Quantum_AI">Quantum_AI</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/Shop-Management-System">Shop-Management-System</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Fawadullah15/access-ai-platform">access-ai-platform</a>
-</sub>
-
-</div>
+<p align="center">
+  <a href="https://github.com/Fawadullah15/mech-copilot">Mech Copilot</a> ·
+  <a href="https://github.com/Fawadullah15/FlameLens-AI">FlameLens AI</a> ·
+  <a href="https://github.com/Fawadullah15/croprotation-">Crop Rotation</a> ·
+  <a href="https://github.com/Fawadullah15/stonic-desktop-agent">Stonic Agent</a> ·
+  <a href="https://github.com/Fawadullah15/lexpro-legal-management">LexPro</a> ·
+  <a href="https://github.com/Fawadullah15/Quantum_AI">Quantum AI</a> ·
+  <a href="https://github.com/Fawadullah15/Shop-Management-System">Shop Management</a> ·
+  <a href="https://github.com/Fawadullah15/access-ai-platform">Access AI</a>
+</p>
 
 <br>
 

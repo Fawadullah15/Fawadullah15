@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="Fawadullah Imraj Animated Engineering Showcase">
+  <defs>
+    <pattern id="fineGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262d" stroke-width="0.6" stroke-opacity="0.65" />
+    </pattern>
+    <radialGradient id="amb0" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF8A4C" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FF8A4C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#56D364" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#56D364" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BC8CFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#BC8CFF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D2A8FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#D2A8FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#79C0FF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#79C0FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb6" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E3B341" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#E3B341" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amb7" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F778BA" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F778BA" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <style>@keyframes statusPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes spinSlow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@keyframes spinReverse { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+@keyframes scanX { 0%, 100% { transform: translateX(0px); opacity: 0.2; } 50% { transform: translateX(220px); opacity: 0.9; } }
+@keyframes scanY { 0%, 100% { transform: translateY(0px); opacity: 0.25; } 50% { transform: translateY(72px); opacity: 0.9; } }
+@keyframes sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes cursorMove { 0%, 100% { transform: translate(0px, 0px); } 33% { transform: translate(78px, -18px); } 66% { transform: translate(118px, 24px); } }
+@keyframes scaleTilt { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes heatRing { 0% { transform: scale(0.75); opacity: 0.85; } 100% { transform: scale(1.35); opacity: 0; } }
+@keyframes barPulse1 { 0%, 100% { transform: scaleY(0.65); } 50% { transform: scaleY(1); } }
+@keyframes barPulse2 { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+@keyframes dashFlow { 0% { stroke-dashoffset: 60; } 100% { stroke-dashoffset: 0; } }
+@keyframes lightTravel { 0% { transform: translateX(0px); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(520px); opacity: 0; } }
+@keyframes telemSweep { 0% { transform: translateX(0px); } 100% { transform: translateX(130px); } }
+.status-dot { animation: statusPulse 2.2s ease-in-out infinite; }
+.spin-slow { animation: spinSlow 14s linear infinite; }
+.spin-rev { animation: spinReverse 10s linear infinite; }
+.scan-x { animation: scanX 3.4s ease-in-out infinite; }
+.scan-y { animation: scanY 3.0s ease-in-out infinite; }
+.sway { animation: sway 3.2s ease-in-out infinite; }
+.cursor-move { animation: cursorMove 4.5s ease-in-out infinite; }
+.scale-tilt { animation: scaleTilt 4.0s ease-in-out infinite; }
+.heat-ring { animation: heatRing 2.6s ease-out infinite; }
+.bar-p1 { animation: barPulse1 2.2s ease-in-out infinite; }
+.bar-p2 { animation: barPulse2 2.2s ease-in-out infinite; }
+.dash-flow { stroke-dasharray: 6 6; animation: dashFlow 2.4s linear infinite; }
+.light-travel { animation: lightTravel 4.8s linear infinite; }
+.telem-sweep { animation: telemSweep 3.2s ease-in-out infinite alternate; }
+@keyframes proj0 { 0%, 11.45% { opacity: 1; visibility: visible; transform: translateY(0px); } 12.50%, 98.95% { opacity: 0; visibility: hidden; transform: translateY(4px); } 100% { opacity: 1; visibility: visible; transform: translateY(0px); } }
+@keyframes marker0 { 0%, 11.45% { opacity: 1; transform: scaleX(1.3); } 12.50%, 98.95% { opacity: 0.25; transform: scaleX(1); } 100% { opacity: 1; transform: scaleX(1.3); } }
+.proj-0 { opacity: 1; animation: proj0 48s ease-in-out infinite; }
+.marker-0 { opacity: 1; animation: marker0 48s ease-in-out infinite; }
+@keyframes proj1 { 0%, 12.50% { opacity: 0; visibility: hidden; transform: translateY(4px); } 13.55%, 23.95% { opacity: 1; visibility: visible; transform: translateY(0px); } 25.00%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker1 { 0%, 12.50% { opacity: 0.25; transform: scaleX(1); } 13.55%, 23.95% { opacity: 1; transform: scaleX(1.3); } 25.00%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-1 { opacity: 0; animation: proj1 48s ease-in-out infinite; }
+.marker-1 { opacity: 0.25; animation: marker1 48s ease-in-out infinite; }
+@keyframes proj2 { 0%, 25.00% { opacity: 0; visibility: hidden; transform: translateY(4px); } 26.05%, 36.45% { opacity: 1; visibility: visible; transform: translateY(0px); } 37.50%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker2 { 0%, 25.00% { opacity: 0.25; transform: scaleX(1); } 26.05%, 36.45% { opacity: 1; transform: scaleX(1.3); } 37.50%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-2 { opacity: 0; animation: proj2 48s ease-in-out infinite; }
+.marker-2 { opacity: 0.25; animation: marker2 48s ease-in-out infinite; }
+@keyframes proj3 { 0%, 37.50% { opacity: 0; visibility: hidden; transform: translateY(4px); } 38.55%, 48.95% { opacity: 1; visibility: visible; transform: translateY(0px); } 50.00%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker3 { 0%, 37.50% { opacity: 0.25; transform: scaleX(1); } 38.55%, 48.95% { opacity: 1; transform: scaleX(1.3); } 50.00%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-3 { opacity: 0; animation: proj3 48s ease-in-out infinite; }
+.marker-3 { opacity: 0.25; animation: marker3 48s ease-in-out infinite; }
+@keyframes proj4 { 0%, 50.00% { opacity: 0; visibility: hidden; transform: translateY(4px); } 51.05%, 61.45% { opacity: 1; visibility: visible; transform: translateY(0px); } 62.50%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker4 { 0%, 50.00% { opacity: 0.25; transform: scaleX(1); } 51.05%, 61.45% { opacity: 1; transform: scaleX(1.3); } 62.50%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-4 { opacity: 0; animation: proj4 48s ease-in-out infinite; }
+.marker-4 { opacity: 0.25; animation: marker4 48s ease-in-out infinite; }
+@keyframes proj5 { 0%, 62.50% { opacity: 0; visibility: hidden; transform: translateY(4px); } 63.55%, 73.95% { opacity: 1; visibility: visible; transform: translateY(0px); } 75.00%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker5 { 0%, 62.50% { opacity: 0.25; transform: scaleX(1); } 63.55%, 73.95% { opacity: 1; transform: scaleX(1.3); } 75.00%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-5 { opacity: 0; animation: proj5 48s ease-in-out infinite; }
+.marker-5 { opacity: 0.25; animation: marker5 48s ease-in-out infinite; }
+@keyframes proj6 { 0%, 75.00% { opacity: 0; visibility: hidden; transform: translateY(4px); } 76.05%, 86.45% { opacity: 1; visibility: visible; transform: translateY(0px); } 87.50%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker6 { 0%, 75.00% { opacity: 0.25; transform: scaleX(1); } 76.05%, 86.45% { opacity: 1; transform: scaleX(1.3); } 87.50%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-6 { opacity: 0; animation: proj6 48s ease-in-out infinite; }
+.marker-6 { opacity: 0.25; animation: marker6 48s ease-in-out infinite; }
+@keyframes proj7 { 0%, 87.50% { opacity: 0; visibility: hidden; transform: translateY(4px); } 88.55%, 98.95% { opacity: 1; visibility: visible; transform: translateY(0px); } 100.00%, 100% { opacity: 0; visibility: hidden; transform: translateY(4px); } }
+@keyframes marker7 { 0%, 87.50% { opacity: 0.25; transform: scaleX(1); } 88.55%, 98.95% { opacity: 1; transform: scaleX(1.3); } 100.00%, 100% { opacity: 0.25; transform: scaleX(1); } }
+.proj-7 { opacity: 0; animation: proj7 48s ease-in-out infinite; }
+.marker-7 { opacity: 0.25; animation: marker7 48s ease-in-out infinite; }</style>
+  <rect x="1" y="1" width="818" height="318" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+  <rect x="1" y="1" width="818" height="318" rx="12" fill="url(#fineGrid)" />
+  <g id="zone-a-header">
+    <text x="32" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="23" font-weight="700" letter-spacing="1" fill="#f0f6fc">FAWADULLAH IMRAJ</text>
+    <text x="294" y="33" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="11" fill="#8b949e">@Fawadullah15</text>
+    <text x="32" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="10" font-weight="600" letter-spacing="1.1" fill="#58A6FF">AI ENGINEER / AUTOMATION ENGINEER</text>
+    <text x="32" y="69" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" letter-spacing="0.5" fill="#6e7681">QUANTUM AI  ·  BS ARTIFICIAL INTELLIGENCE · UNIVERSITY OF PESHAWAR</text>
+    <rect x="576" y="20" width="212" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="591" cy="32" r="3.5" fill="#56D364" class="status-dot" />
+    <text x="602" y="35.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.2" font-weight="600" letter-spacing="0.6" fill="#f0f6fc">BUILDING INTELLIGENT SYSTEMS</text>
+    <line x1="24" y1="84" x2="796" y2="84" stroke="#21262d" stroke-width="1" />
+  </g>
+  <g id="zone-b-showcase">
+    <g class="proj-0" id="project-01">
+      <g id="info-mech-copilot">
+        <circle cx="650" cy="164" r="125" fill="url(#amb0)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#58A6FF">01 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">INDUSTRIAL AI</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">MECH-COPILOT</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Deterministic CAD &amp; Engineering Copilot.</text>
+        <rect x="32" y="182" width="29" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">AI</text>
+        <rect x="69.0" y="182" width="36" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="77.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">CAD</text>
+        <rect x="112.5" y="182" width="88" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="120.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">ENGINEERING</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="22" height="3" rx="1.5" fill="#58A6FF" />
+      </g>
+      <g id="art-mech-copilot">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <line x1="530" y1="104" x2="530" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="550" y1="104" x2="550" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="570" y1="104" x2="570" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="590" y1="104" x2="590" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="610" y1="104" x2="610" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="630" y1="104" x2="630" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="650" y1="104" x2="650" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="670" y1="104" x2="670" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="690" y1="104" x2="690" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="710" y1="104" x2="710" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="730" y1="104" x2="730" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="750" y1="104" x2="750" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="770" y1="104" x2="770" y2="224" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="114" x2="782" y2="114" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="134" x2="782" y2="134" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="154" x2="782" y2="154" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="174" x2="782" y2="174" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="194" x2="782" y2="194" stroke="#21262d" stroke-width="0.6" />
+        <line x1="518" y1="214" x2="782" y2="214" stroke="#21262d" stroke-width="0.6" />
+        <rect x="558" y="132" width="28" height="64" rx="3" fill="#161b22" stroke="#58A6FF" stroke-width="1.4" />
+        <rect x="714" y="132" width="28" height="64" rx="3" fill="#161b22" stroke="#58A6FF" stroke-width="1.4" />
+        <rect x="536" y="153" width="228" height="22" rx="3" fill="#0d1117" stroke="#f0f6fc" stroke-width="1.3" />
+        <line x1="536" y1="164" x2="764" y2="164" stroke="#58A6FF" stroke-width="0.9" stroke-dasharray="4 3" />
+        <g style="transform-origin: 650px 164px;" class="spin-slow">
+          <circle cx="650" cy="164" r="24" fill="none" stroke="#58A6FF" stroke-width="1.1" stroke-dasharray="5 4" />
+          <line x1="650" y1="140" x2="650" y2="188" stroke="#58A6FF" stroke-width="1" />
+        </g>
+        <line x1="558" y1="208" x2="742" y2="208" stroke="#8b949e" stroke-width="0.9" class="dash-flow" />
+        <text x="635" y="219" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="8" fill="#58A6FF">Ø 42.0mm</text>
+        <circle cx="572" cy="142" r="3" fill="#58A6FF" class="status-dot" />
+        <circle cx="728" cy="142" r="3" fill="#58A6FF" class="status-dot" />
+        <line x1="532" y1="108" x2="532" y2="220" stroke="#58A6FF" stroke-width="1.2" class="scan-x" />
+      </g>
+    </g>
+    <g class="proj-1" id="project-02">
+      <g id="info-FlameLens-AI">
+        <circle cx="650" cy="164" r="125" fill="url(#amb1)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#FF8A4C">02 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">NASA SPACE APPS 2026</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">FLAMELENS AI</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Microgravity Combustion Intelligence.</text>
+        <rect x="32" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">FASTAPI</text>
+        <rect x="101.5" y="182" width="48" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="109.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">REACT</text>
+        <rect x="158.0" y="182" width="100" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="166.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">SCIENTIFIC AI</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="45" height="3" rx="1.5" fill="#FF8A4C" />
+      </g>
+      <g id="art-FlameLens-AI">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <rect x="548" y="112" width="204" height="104" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+        <circle cx="650" cy="164" r="40" fill="none" stroke="#FF8A4C" stroke-width="1" stroke-opacity="0.5" />
+        <circle cx="650" cy="164" r="26" fill="none" stroke="#FF8A4C" stroke-width="1.2" style="transform-origin: 650px 164px;" class="heat-ring" />
+        <g style="transform-origin: 650px 180px;" class="sway">
+          <path d="M650,132 C666,150 672,170 662,186 C656,193 644,193 638,186 C628,170 634,150 650,132 Z" fill="#FF8A4C" fill-opacity="0.28" stroke="#FF8A4C" stroke-width="1.6" />
+          <path d="M650,150 C658,160 660,173 650,182 C640,173 642,160 650,150 Z" fill="#f0f6fc" fill-opacity="0.85" />
+        </g>
+        <g style="transform-origin: 650px 164px;" class="spin-slow">
+          <ellipse cx="650" cy="164" rx="62" ry="22" fill="none" stroke="#8b949e" stroke-width="0.8" stroke-dasharray="3 3" />
+          <circle cx="712" cy="164" r="3" fill="#FF8A4C" />
+          <circle cx="588" cy="164" r="2.5" fill="#f0f6fc" />
+        </g>
+        <text x="558" y="126" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="8" fill="#FF8A4C">0g · 1420K</text>
+        <circle cx="738" cy="123" r="2.8" fill="#FF8A4C" class="status-dot" />
+      </g>
+    </g>
+    <g class="proj-2" id="project-03">
+      <g id="info-croprotation-">
+        <circle cx="650" cy="164" r="125" fill="url(#amb2)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#56D364">03 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">AGRICULTURAL AI</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">CROP ROTATION</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">AI Crop Rotation &amp; Soil Intelligence.</text>
+        <rect x="32" y="182" width="74" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">GEMINI AI</text>
+        <rect x="114.5" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="122.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">LEAFLET</text>
+        <rect x="184.0" y="182" width="68" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="192.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">REACT 19</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="68" height="3" rx="1.5" fill="#56D364" />
+      </g>
+      <g id="art-croprotation-">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <polygon points="650,114 762,150 650,188 538,150" fill="#161b22" stroke="#56D364" stroke-width="1.2" />
+        <polygon points="538,150 650,188 650,210 538,172" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+        <polygon points="762,150 650,188 650,210 762,172" fill="#161b22" stroke="#30363d" stroke-width="1" />
+        <g style="transform-origin: 610px 146px;" class="sway">
+          <line x1="610" y1="146" x2="610" y2="124" stroke="#56D364" stroke-width="1.6" />
+          <circle cx="605" cy="132" r="3" fill="#56D364" fill-opacity="0.7" />
+          <circle cx="615" cy="128" r="3" fill="#f0f6fc" fill-opacity="0.7" />
+        </g>
+        <path d="M610,164 L604,178 M610,164 L616,176" stroke="#6e7681" stroke-width="0.9" />
+        <g style="transform-origin: 650px 152px;" class="sway">
+          <line x1="650" y1="152" x2="650" y2="130" stroke="#56D364" stroke-width="1.6" />
+          <circle cx="645" cy="138" r="3" fill="#56D364" fill-opacity="0.7" />
+          <circle cx="655" cy="134" r="3" fill="#f0f6fc" fill-opacity="0.7" />
+        </g>
+        <path d="M650,170 L644,184 M650,170 L656,182" stroke="#6e7681" stroke-width="0.9" />
+        <g style="transform-origin: 690px 146px;" class="sway">
+          <line x1="690" y1="146" x2="690" y2="124" stroke="#56D364" stroke-width="1.6" />
+          <circle cx="685" cy="132" r="3" fill="#56D364" fill-opacity="0.7" />
+          <circle cx="695" cy="128" r="3" fill="#f0f6fc" fill-opacity="0.7" />
+        </g>
+        <path d="M690,164 L684,178 M690,164 L696,176" stroke="#6e7681" stroke-width="0.9" />
+        <g style="transform-origin: 742px 128px;" class="spin-slow">
+          <circle cx="742" cy="128" r="14" fill="none" stroke="#56D364" stroke-width="1.3" stroke-dasharray="16 6" />
+        </g>
+        <circle cx="650" cy="198" r="2.6" fill="#56D364" class="status-dot" />
+        <line x1="540" y1="114" x2="540" y2="210" stroke="#56D364" stroke-width="1" class="scan-x" />
+      </g>
+    </g>
+    <g class="proj-3" id="project-04">
+      <g id="info-stonic-desktop-agent">
+        <circle cx="650" cy="164" r="125" fill="url(#amb3)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#BC8CFF">04 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">DESKTOP AUTOMATION</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">STONIC DESKTOP AGENT</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Autonomous Windows Desktop Intelligence.</text>
+        <rect x="32" y="182" width="68" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">ELECTRON</text>
+        <rect x="108.0" y="182" width="48" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="116.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">WIN32</text>
+        <rect x="164.5" y="182" width="81" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="172.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">PLAYWRIGHT</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="90" height="3" rx="1.5" fill="#BC8CFF" />
+      </g>
+      <g id="art-stonic-desktop-agent">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <rect x="542" y="110" width="216" height="98" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.4" />
+        <line x1="650" y1="208" x2="650" y2="220" stroke="#8b949e" stroke-width="2" />
+        <line x1="626" y1="220" x2="674" y2="220" stroke="#8b949e" stroke-width="2" />
+        <rect x="554" y="122" width="86" height="52" rx="4" fill="#0d1117" stroke="#BC8CFF" stroke-width="1.1" />
+        <rect x="660" y="134" width="84" height="58" rx="4" fill="#0d1117" stroke="#8b949e" stroke-width="1" />
+        <path d="M640,148 L660,156" stroke="#BC8CFF" stroke-width="1.2" class="dash-flow" />
+        <circle cx="572" cy="148" r="3.5" fill="#BC8CFF" class="status-dot" />
+        <circle cx="680" cy="162" r="3.5" fill="#BC8CFF" class="status-dot" />
+        <g class="cursor-move">
+          <polygon points="564,158 564,174 570,170 576,176" fill="#f0f6fc" stroke="#BC8CFF" stroke-width="1" />
+        </g>
+      </g>
+    </g>
+    <g class="proj-4" id="project-05">
+      <g id="info-lexpro-legal-management">
+        <circle cx="650" cy="164" r="125" fill="url(#amb4)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#D2A8FF">05 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">LEGAL TECHNOLOGY</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">LEXPRO</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Enterprise Legal &amp; Advocate Management Suite.</text>
+        <rect x="32" y="182" width="68" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">ELECTRON</text>
+        <rect x="108.0" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="116.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">DRIZZLE</text>
+        <rect x="177.5" y="182" width="68" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="185.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">DEEPSEEK</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="112" height="3" rx="1.5" fill="#D2A8FF" />
+      </g>
+      <g id="art-lexpro-legal-management">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <rect x="548" y="124" width="86" height="92" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1.1" />
+        <rect x="556" y="116" width="86" height="92" rx="4" fill="#161b22" stroke="#D2A8FF" stroke-width="1.2" />
+        <line x1="568" y1="134" x2="628" y2="134" stroke="#6e7681" stroke-width="1.4" />
+        <line x1="568" y1="148" x2="628" y2="148" stroke="#6e7681" stroke-width="1.4" />
+        <line x1="568" y1="162" x2="628" y2="162" stroke="#6e7681" stroke-width="1.4" />
+        <line x1="568" y1="176" x2="628" y2="176" stroke="#6e7681" stroke-width="1.4" />
+        <line x1="562" y1="124" x2="636" y2="124" stroke="#D2A8FF" stroke-width="1.5" class="scan-y" />
+        <line x1="710" y1="122" x2="710" y2="204" stroke="#f0f6fc" stroke-width="1.6" />
+        <line x1="692" y1="204" x2="728" y2="204" stroke="#f0f6fc" stroke-width="1.6" />
+        <g style="transform-origin: 710px 136px;" class="scale-tilt">
+          <line x1="676" y1="136" x2="744" y2="136" stroke="#D2A8FF" stroke-width="1.6" />
+          <polygon points="676,136 664,164 688,164" fill="none" stroke="#D2A8FF" stroke-width="1.2" />
+          <polygon points="744,136 732,164 756,164" fill="none" stroke="#D2A8FF" stroke-width="1.2" />
+        </g>
+        <circle cx="710" cy="120" r="4" fill="#D2A8FF" class="status-dot" />
+      </g>
+    </g>
+    <g class="proj-5" id="project-06">
+      <g id="info-Quantum_AI">
+        <circle cx="650" cy="164" r="125" fill="url(#amb5)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#79C0FF">06 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">AI SYSTEMS &amp; SOFTWARE</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">QUANTUM AI</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Official 3D Corporate Platform &amp; AI Assistant.</text>
+        <rect x="32" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">NEXT.JS</text>
+        <rect x="101.5" y="182" width="68" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="109.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">THREE.JS</text>
+        <rect x="177.5" y="182" width="55" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="185.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">PRISMA</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="135" height="3" rx="1.5" fill="#79C0FF" />
+      </g>
+      <g id="art-Quantum_AI">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <g style="transform-origin: 650px 164px;" class="spin-slow">
+          <ellipse cx="650" cy="164" rx="74" ry="26" fill="none" stroke="#79C0FF" stroke-width="1.2" />
+          <circle cx="724" cy="164" r="3.2" fill="#f0f6fc" />
+        </g>
+        <g style="transform-origin: 650px 164px;" class="spin-rev">
+          <ellipse cx="650" cy="164" rx="26" ry="60" fill="none" stroke="#8b949e" stroke-width="1.1" />
+          <circle cx="650" cy="104" r="3" fill="#79C0FF" />
+        </g>
+        <polygon points="650,126 686,164 650,202 614,164" fill="#79C0FF" fill-opacity="0.12" stroke="#79C0FF" stroke-width="1.4" class="dash-flow" />
+        <circle cx="650" cy="164" r="8" fill="#79C0FF" class="status-dot" />
+        <circle cx="650" cy="164" r="3" fill="#ffffff" />
+      </g>
+    </g>
+    <g class="proj-6" id="project-07">
+      <g id="info-Shop-Management-System">
+        <circle cx="650" cy="164" r="125" fill="url(#amb6)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#E3B341">07 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">BUSINESS SOFTWARE</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">SHOP MANAGEMENT</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Offline-First POS, Inventory &amp; Analytics.</text>
+        <rect x="32" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">FASTAPI</text>
+        <rect x="101.5" y="182" width="48" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="109.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">REACT</text>
+        <rect x="158.0" y="182" width="55" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="166.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">SQLITE</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="158" height="3" rx="1.5" fill="#E3B341" />
+      </g>
+      <g id="art-Shop-Management-System">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <rect x="538" y="124" width="66" height="78" rx="5" fill="#161b22" stroke="#E3B341" stroke-width="1.3" />
+        <rect x="548" y="134" width="46" height="22" rx="2" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+        <text x="554" y="149" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" fill="#E3B341">POS OK</text>
+        <rect x="622" y="160" width="12" height="42" rx="2" fill="#E3B341" style="transform-origin: 628px 202px;" class="bar-p1" />
+        <rect x="640" y="142" width="12" height="60" rx="2" fill="#f0f6fc" style="transform-origin: 646px 202px;" class="bar-p2" />
+        <rect x="658" y="150" width="12" height="52" rx="2" fill="#E3B341" style="transform-origin: 664px 202px;" class="bar-p1" />
+        <ellipse cx="734" cy="138" rx="26" ry="8" fill="#161b22" stroke="#E3B341" stroke-width="1.3" />
+        <path d="M708,138 L708,190 A26,8 0 0,0 760,190 L760,138" fill="#161b22" stroke="#E3B341" stroke-width="1.3" />
+        <line x1="604" y1="164" x2="708" y2="164" stroke="#E3B341" stroke-width="1.1" class="dash-flow" />
+        <circle cx="734" cy="164" r="3.5" fill="#E3B341" class="status-dot" />
+      </g>
+    </g>
+    <g class="proj-7" id="project-08">
+      <g id="info-access-ai-platform">
+        <circle cx="650" cy="164" r="125" fill="url(#amb7)" />
+        <text x="32" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="10.5" font-weight="700" fill="#F778BA">08 / 08</text>
+        <text x="88" y="110" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" letter-spacing="0.9" fill="#6e7681">SOCIAL IMPACT AI</text>
+        <text x="32" y="142" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="19" font-weight="700" letter-spacing="0.2" fill="#f0f6fc">ACCESS AI</text>
+        <text x="32" y="164" font-family="Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif" font-size="11" fill="#8b949e">Multilingual AI Opportunity Discovery Platform.</text>
+        <rect x="32" y="182" width="62" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="40" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">FASTAPI</text>
+        <rect x="101.5" y="182" width="48" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="109.5" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">REACT</text>
+        <rect x="158.0" y="182" width="55" height="20" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.9" />
+        <text x="166.0" y="195.5" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" font-weight="600" fill="#f0f6fc">DOCKER</text>
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#21262d" />
+        <rect x="32" y="218" width="180" height="3" rx="1.5" fill="#F778BA" />
+      </g>
+      <g id="art-access-ai-platform">
+        <rect x="516" y="102" width="270" height="125" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+        <line x1="650" y1="164" x2="566" y2="130" stroke="#F778BA" stroke-width="1.1" class="dash-flow" />
+        <circle cx="566" cy="130" r="7" fill="#161b22" stroke="#F778BA" stroke-width="1.3" />
+        <circle cx="566" cy="130" r="2.5" fill="#f0f6fc" class="status-dot" />
+        <line x1="650" y1="164" x2="734" y2="130" stroke="#F778BA" stroke-width="1.1" class="dash-flow" />
+        <circle cx="734" cy="130" r="7" fill="#161b22" stroke="#F778BA" stroke-width="1.3" />
+        <circle cx="734" cy="130" r="2.5" fill="#f0f6fc" class="status-dot" />
+        <line x1="650" y1="164" x2="558" y2="194" stroke="#F778BA" stroke-width="1.1" class="dash-flow" />
+        <circle cx="558" cy="194" r="7" fill="#161b22" stroke="#F778BA" stroke-width="1.3" />
+        <circle cx="558" cy="194" r="2.5" fill="#f0f6fc" class="status-dot" />
+        <line x1="650" y1="164" x2="742" y2="194" stroke="#F778BA" stroke-width="1.1" class="dash-flow" />
+        <circle cx="742" cy="194" r="7" fill="#161b22" stroke="#F778BA" stroke-width="1.3" />
+        <circle cx="742" cy="194" r="2.5" fill="#f0f6fc" class="status-dot" />
+        <line x1="650" y1="164" x2="650" y2="118" stroke="#F778BA" stroke-width="1.1" class="dash-flow" />
+        <circle cx="650" cy="118" r="7" fill="#161b22" stroke="#F778BA" stroke-width="1.3" />
+        <circle cx="650" cy="118" r="2.5" fill="#f0f6fc" class="status-dot" />
+        <circle cx="650" cy="164" r="18" fill="#161b22" stroke="#F778BA" stroke-width="1.8" />
+        <circle cx="650" cy="164" r="6" fill="#F778BA" class="status-dot" />
+        <g style="transform-origin: 650px 164px;" class="spin-slow">
+          <circle cx="650" cy="164" r="32" fill="none" stroke="#8b949e" stroke-width="0.9" stroke-dasharray="8 6" />
+        </g>
+        <text x="584" y="214" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="8" fill="#8b949e">EN · UR · PS · MULTILINGUAL</text>
+      </g>
+    </g>
+  </g>
+  <g id="zone-c-telemetry">
+    <line x1="24" y1="246" x2="796" y2="246" stroke="#21262d" stroke-width="1" />
+    <rect x="24" y="252" width="772" height="26" rx="4" fill="#161b22" stroke="#21262d" stroke-width="0.8" />
+    <circle cx="38" cy="265" r="3" fill="#56D364" class="status-dot" />
+    <text x="48" y="268" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9" fill="#8b949e">SYSTEM: ONLINE   |   PROJECTS: 08   |   STACK: AI / ML / AUTOMATION   |   STATUS: ACTIVE</text>
+    <rect x="548" y="263.5" width="140" height="3" rx="1.5" fill="#21262d" />
+    <rect x="548" y="263.5" width="14" height="3" rx="1.5" fill="#58A6FF" class="telem-sweep" />
+    <g style="transform-origin: 708px 265px;" class="spin-slow">
+      <polygon points="708,260 713,265 708,270 703,265" fill="none" stroke="#8b949e" stroke-width="1.1" />
+    </g>
+    <path d="M726,265 L736,265 L741,259 L746,271 L751,262 L756,265 L784,265" fill="none" stroke="#58A6FF" stroke-width="1.1" class="dash-flow" />
+  </g>
+  <g id="zone-d-signature">
+    <line x1="32" y1="294" x2="564" y2="294" stroke="#21262d" stroke-width="1.5" />
+    <rect x="32" y="293" width="44" height="2" rx="1" fill="#f0f6fc" class="light-travel" />
+    <rect x="32" y="301" width="18" height="4" rx="2" fill="#58A6FF" class="marker-0" style="transform-origin: 32px 303px;" />
+    <rect x="58" y="301" width="18" height="4" rx="2" fill="#FF8A4C" class="marker-1" style="transform-origin: 58px 303px;" />
+    <rect x="84" y="301" width="18" height="4" rx="2" fill="#56D364" class="marker-2" style="transform-origin: 84px 303px;" />
+    <rect x="110" y="301" width="18" height="4" rx="2" fill="#BC8CFF" class="marker-3" style="transform-origin: 110px 303px;" />
+    <rect x="136" y="301" width="18" height="4" rx="2" fill="#D2A8FF" class="marker-4" style="transform-origin: 136px 303px;" />
+    <rect x="162" y="301" width="18" height="4" rx="2" fill="#79C0FF" class="marker-5" style="transform-origin: 162px 303px;" />
+    <rect x="188" y="301" width="18" height="4" rx="2" fill="#E3B341" class="marker-6" style="transform-origin: 188px 303px;" />
+    <rect x="214" y="301" width="18" height="4" rx="2" fill="#F778BA" class="marker-7" style="transform-origin: 214px 303px;" />
+    <text x="788" y="304" text-anchor="end" font-family="&quot;SFMono-Regular&quot;, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#6e7681">ENGINEERING THE FUTURE / 2026</text>
+  </g>
+</svg>
